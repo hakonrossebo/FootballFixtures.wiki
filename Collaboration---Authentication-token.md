@@ -7,4 +7,4 @@ To be able to run this app, you need to supply an API token in a separate file p
 </strings>
 ```
 
-This API token can be given by @hakonrossebo, or request a new token here http://api.football-data.org/register
+This API token can be given by @hakonrossebo - or request a new token here http://api.football-data.org/register
